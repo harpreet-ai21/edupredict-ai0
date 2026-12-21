@@ -1,0 +1,320 @@
+{
+  "version": "v1-20261220",
+  "trained_at": "2026-12-20T17:28:07+00:00",
+  "dataset": {
+    "source": "sample_students.csv",
+    "cleaning": {
+      "rows_in": 3000,
+      "duplicates_removed": 0,
+      "values_clipped": 0,
+      "missing_target_dropped": 0,
+      "missing_feature_values": {},
+      "rows_out": 3000
+    },
+    "train_rows": 2400,
+    "test_rows": 600,
+    "test_size": 0.2,
+    "cv_folds": 5,
+    "random_state": 42,
+    "features": [
+      "attendance_pct",
+      "prev_sem_marks",
+      "internal_marks",
+      "assignment_score",
+      "assignments_completed",
+      "study_hours",
+      "participation_score",
+      "semester",
+      "department"
+    ],
+    "sklearn_version": "1.9.1",
+    "test_student_codes_disjoint_from_train": true
+  },
+  "eda": {
+    "rows": 3000,
+    "target_describe": {
+      "count": 3000.0,
+      "mean": 59.8,
+      "std": 11.91,
+      "min": 19.3,
+      "25%": 51.9,
+      "50%": 59.7,
+      "75%": 67.8,
+      "max": 100.0
+    },
+    "risk_distribution": {
+      "Low": 1477,
+      "Medium": 1374,
+      "High": 149
+    },
+    "correlation_with_final_marks": {
+      "internal_marks": 0.867,
+      "prev_sem_marks": 0.854,
+      "attendance_pct": 0.714,
+      "assignments_completed": 0.656,
+      "study_hours": 0.653,
+      "assignment_score": 0.626,
+      "participation_score": 0.59,
+      "semester": -0.007
+    },
+    "missing_values": 0
+  },
+  "regression": {
+    "selected": "Gradient Boosting",
+    "comparison": [
+      {
+        "model": "Linear Regression (baseline)",
+        "cv_rmse": 4.117,
+        "cv_rmse_std": 0.149,
+        "cv_r2": 0.8812,
+        "test_mae": 3.132,
+        "test_rmse": 3.922,
+        "test_r2": 0.8875
+      },
+      {
+        "model": "Decision Tree",
+        "cv_rmse": 5.353,
+        "cv_rmse_std": 0.199,
+        "cv_r2": 0.7989,
+        "test_mae": 4.105,
+        "test_rmse": 5.143,
+        "test_r2": 0.8065
+      },
+      {
+        "model": "Random Forest",
+        "cv_rmse": 4.443,
+        "cv_rmse_std": 0.131,
+        "cv_r2": 0.8616,
+        "test_mae": 3.35,
+        "test_rmse": 4.169,
+        "test_r2": 0.8728
+      },
+      {
+        "model": "Gradient Boosting",
+        "cv_rmse": 4.361,
+        "cv_rmse_std": 0.157,
+        "cv_r2": 0.8667,
+        "test_mae": 3.237,
+        "test_rmse": 4.051,
+        "test_r2": 0.8799
+      }
+    ],
+    "importance": [
+      {
+        "feature": "prev_sem_marks",
+        "importance": 2.3666
+      },
+      {
+        "feature": "internal_marks",
+        "importance": 2.2555
+      },
+      {
+        "feature": "study_hours",
+        "importance": 0.9289
+      },
+      {
+        "feature": "assignment_score",
+        "importance": 0.8536
+      },
+      {
+        "feature": "attendance_pct",
+        "importance": 0.6058
+      },
+      {
+        "feature": "participation_score",
+        "importance": 0.2151
+      },
+      {
+        "feature": "assignments_completed",
+        "importance": 0.0236
+      },
+      {
+        "feature": "semester",
+        "importance": 0.0048
+      }
+    ]
+  },
+  "classification": {
+    "selected": "Gradient Boosting (calibrated)",
+    "comparison": [
+      {
+        "model": "Logistic Regression",
+        "cv_macro_f1": 0.7635,
+        "cv_accuracy": 0.8308,
+        "test_macro_f1": 0.7652,
+        "test_accuracy": 0.82
+      },
+      {
+        "model": "Random Forest",
+        "cv_macro_f1": 0.7667,
+        "cv_accuracy": 0.8358,
+        "test_macro_f1": 0.7986,
+        "test_accuracy": 0.8417
+      },
+      {
+        "model": "Gradient Boosting",
+        "cv_macro_f1": 0.7695,
+        "cv_accuracy": 0.8458,
+        "test_macro_f1": 0.8229,
+        "test_accuracy": 0.8467
+      }
+    ],
+    "test": {
+      "accuracy": 0.8466666666666667,
+      "macro_f1": 0.7662427476968788,
+      "confusion_matrix": [
+        [
+          251,
+          44,
+          0
+        ],
+        [
+          28,
+          243,
+          4
+        ],
+        [
+          0,
+          16,
+          14
+        ]
+      ],
+      "labels": [
+        "Low",
+        "Medium",
+        "High"
+      ],
+      "per_class": {
+        "Low": {
+          "precision": 0.899641577060932,
+          "recall": 0.8508474576271187,
+          "f1-score": 0.8745644599303136,
+          "support": 295.0
+        },
+        "Medium": {
+          "precision": 0.801980198019802,
+          "recall": 0.8836363636363637,
+          "f1-score": 0.8408304498269896,
+          "support": 275.0
+        },
+        "High": {
+          "precision": 0.7777777777777778,
+          "recall": 0.4666666666666667,
+          "f1-score": 0.5833333333333334,
+          "support": 30.0
+        },
+        "accuracy": 0.8466666666666667,
+        "macro avg": {
+          "precision": 0.826466517619504,
+          "recall": 0.7337168293100497,
+          "f1-score": 0.7662427476968788,
+          "support": 600.0
+        },
+        "weighted avg": {
+          "precision": 0.848786921702923,
+          "recall": 0.8466666666666667,
+          "f1-score": 0.8445414823031077,
+          "support": 600.0
+        }
+      }
+    },
+    "calibration": {
+      "method": "sigmoid (Platt) via CalibratedClassifierCV",
+      "brier_multiclass_uncalibrated": 0.2147,
+      "brier_multiclass_calibrated": 0.211,
+      "reliability_high_calibrated": [
+        {
+          "mean_predicted": 0.0051,
+          "observed": 0.0,
+          "n": 120
+        },
+        {
+          "mean_predicted": 0.0056,
+          "observed": 0.0,
+          "n": 120
+        },
+        {
+          "mean_predicted": 0.0062,
+          "observed": 0.0,
+          "n": 120
+        },
+        {
+          "mean_predicted": 0.009,
+          "observed": 0.0083,
+          "n": 120
+        },
+        {
+          "mean_predicted": 0.2119,
+          "observed": 0.2417,
+          "n": 120
+        }
+      ],
+      "reliability_high_uncalibrated": [
+        {
+          "mean_predicted": 0.0004,
+          "observed": 0.0,
+          "n": 120
+        },
+        {
+          "mean_predicted": 0.001,
+          "observed": 0.0,
+          "n": 120
+        },
+        {
+          "mean_predicted": 0.0017,
+          "observed": 0.0,
+          "n": 120
+        },
+        {
+          "mean_predicted": 0.0033,
+          "observed": 0.0083,
+          "n": 120
+        },
+        {
+          "mean_predicted": 0.2731,
+          "observed": 0.2417,
+          "n": 120
+        }
+      ]
+    },
+    "importance": [
+      {
+        "feature": "internal_marks",
+        "importance": 0.1163
+      },
+      {
+        "feature": "prev_sem_marks",
+        "importance": 0.109
+      },
+      {
+        "feature": "study_hours",
+        "importance": 0.0689
+      },
+      {
+        "feature": "assignment_score",
+        "importance": 0.0645
+      },
+      {
+        "feature": "attendance_pct",
+        "importance": 0.0453
+      },
+      {
+        "feature": "participation_score",
+        "importance": 0.029
+      },
+      {
+        "feature": "assignments_completed",
+        "importance": -0.0001
+      },
+      {
+        "feature": "department",
+        "importance": -0.0027
+      }
+    ]
+  },
+  "limitations": [
+    "Trained on a synthetic dataset: results reflect the generator's assumptions.",
+    "Final models are fit on the training split only, the test split is kept for reporting.",
+    "Predictions are estimates for decision support, not guaranteed outcomes."
+  ]
+}

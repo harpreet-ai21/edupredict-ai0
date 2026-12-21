@@ -1,0 +1,601 @@
+student_code,department,actual_marks,predicted_marks,actual_risk,predicted_risk,p_high
+STU00327,Data Science,45.8,45.3,Medium,Medium,0.0349
+STU01119,Computer Applications,53.0,60.7,Medium,Low,0.0051
+STU01352,Mathematics,61.8,58.4,Low,Medium,0.004
+STU01358,Mathematics,50.5,51.5,Medium,Medium,0.0078
+STU01449,Data Science,67.6,64.5,Low,Low,0.0051
+STU02726,Mathematics,53.5,57.1,Medium,Medium,0.007
+STU02017,Computer Applications,53.3,55.8,Medium,Medium,0.0076
+STU01121,Computer Applications,54.4,60.7,Medium,Low,0.0066
+STU01257,Mathematics,72.2,77.3,Low,Low,0.0057
+STU02113,Mathematics,75.2,71.0,Low,Low,0.0058
+STU02249,Data Science,67.4,65.8,Low,Low,0.0055
+STU01544,Statistics,59.8,56.3,Medium,Medium,0.0052
+STU01053,Mathematics,61.7,64.2,Low,Low,0.0047
+STU02039,Statistics,46.7,45.3,Medium,Medium,0.0201
+STU01467,Data Science,52.3,42.2,Medium,Medium,0.0917
+STU00429,Mathematics,51.9,50.8,Medium,Medium,0.0103
+STU02209,Computer Applications,61.6,63.4,Low,Low,0.0057
+STU02777,Mathematics,64.2,70.6,Low,Low,0.0057
+STU00990,Statistics,49.3,54.3,Medium,Medium,0.0089
+STU00638,Data Science,46.5,50.4,Medium,Medium,0.0237
+STU02353,Computer Applications,70.3,68.5,Low,Low,0.0055
+STU00250,Computer Applications,55.8,49.0,Medium,Medium,0.0555
+STU00172,Computer Applications,54.9,54.8,Medium,Medium,0.0112
+STU00587,Statistics,50.6,43.1,Medium,Medium,0.1227
+STU00102,Mathematics,74.2,73.7,Low,Low,0.0057
+STU02349,Computer Applications,79.0,77.8,Low,Low,0.0057
+STU02241,Computer Applications,68.9,71.3,Low,Low,0.0057
+STU01654,Data Science,53.1,53.6,Medium,Medium,0.0062
+STU01492,Data Science,55.6,57.3,Medium,Medium,0.0048
+STU00253,Mathematics,88.0,82.1,Low,Low,0.0057
+STU01083,Computer Applications,65.1,69.2,Low,Low,0.0057
+STU01143,Statistics,38.7,38.1,High,Medium,0.4386
+STU01797,Computer Applications,65.2,58.5,Low,Medium,0.0064
+STU01566,Data Science,56.1,51.7,Medium,Medium,0.0094
+STU00935,Data Science,61.0,63.0,Low,Low,0.005
+STU01733,Data Science,41.4,47.8,Medium,Medium,0.1448
+STU01949,Data Science,45.0,48.0,Medium,Medium,0.0188
+STU02192,Computer Applications,61.7,56.5,Low,Medium,0.0065
+STU01834,Data Science,61.7,63.5,Low,Low,0.0055
+STU01019,Statistics,48.2,53.1,Medium,Medium,0.0072
+STU01938,Statistics,46.8,51.7,Medium,Medium,0.0084
+STU02849,Statistics,71.8,65.8,Low,Low,0.0057
+STU01420,Computer Applications,51.3,57.5,Medium,Medium,0.0066
+STU01520,Computer Applications,48.5,40.3,Medium,Medium,0.2722
+STU02346,Data Science,51.0,54.6,Medium,Medium,0.0071
+STU01738,Statistics,58.6,57.2,Medium,Medium,0.0058
+STU01440,Data Science,71.0,71.1,Low,Low,0.0063
+STU00550,Mathematics,56.4,60.4,Medium,Low,0.0052
+STU02948,Statistics,59.3,56.9,Medium,Medium,0.0051
+STU01184,Computer Applications,74.7,75.4,Low,Low,0.0057
+STU02401,Mathematics,58.0,61.3,Medium,Medium,0.0087
+STU00790,Mathematics,55.0,58.7,Medium,Medium,0.005
+STU01642,Data Science,72.3,68.8,Low,Low,0.0056
+STU01721,Data Science,65.9,62.3,Low,Low,0.0052
+STU02077,Data Science,62.5,63.5,Low,Low,0.0047
+STU00368,Computer Applications,53.7,51.2,Medium,Medium,0.008
+STU01704,Computer Applications,41.6,35.0,Medium,High,0.5798
+STU02074,Data Science,53.8,58.6,Medium,Medium,0.0056
+STU01629,Computer Applications,59.2,56.9,Medium,Medium,0.0056
+STU00694,Mathematics,44.4,39.8,Medium,Medium,0.4513
+STU01788,Mathematics,45.3,47.8,Medium,Medium,0.0346
+STU00178,Data Science,59.2,56.0,Medium,Medium,0.0062
+STU00056,Computer Applications,46.3,56.5,Medium,Medium,0.0054
+STU00057,Mathematics,53.3,59.4,Medium,Low,0.0076
+STU01952,Computer Applications,70.3,72.6,Low,Low,0.0057
+STU00991,Mathematics,63.8,62.7,Low,Low,0.0065
+STU02160,Mathematics,51.4,48.9,Medium,Medium,0.0137
+STU01283,Data Science,32.0,35.6,High,High,0.5898
+STU02131,Mathematics,52.2,54.6,Medium,Medium,0.0066
+STU02793,Computer Applications,59.9,55.4,Medium,Medium,0.0064
+STU01897,Computer Applications,42.1,43.7,Medium,Medium,0.184
+STU02739,Statistics,81.9,81.9,Low,Low,0.0056
+STU00950,Data Science,23.5,27.4,High,High,0.7746
+STU02935,Data Science,57.9,53.5,Medium,Medium,0.0072
+STU00573,Computer Applications,66.4,67.7,Low,Low,0.0063
+STU00650,Statistics,61.7,53.4,Low,Medium,0.0206
+STU01535,Computer Applications,81.1,85.2,Low,Low,0.0057
+STU01232,Data Science,55.0,53.8,Medium,Medium,0.0062
+STU01045,Mathematics,41.3,47.9,Medium,Medium,0.0285
+STU01102,Data Science,59.9,61.1,Medium,Low,0.0049
+STU00626,Statistics,60.7,60.3,Low,Low,0.0055
+STU02186,Data Science,62.3,57.9,Low,Medium,0.007
+STU00084,Mathematics,54.5,51.2,Medium,Medium,0.0114
+STU02961,Data Science,40.9,43.6,Medium,Medium,0.1439
+STU02087,Mathematics,65.8,65.1,Low,Low,0.0058
+STU02036,Data Science,50.2,54.7,Medium,Medium,0.0063
+STU01417,Data Science,79.8,78.1,Low,Low,0.0057
+STU01533,Mathematics,75.7,73.5,Low,Low,0.0057
+STU01321,Data Science,52.1,44.9,Medium,Medium,0.0389
+STU00523,Mathematics,69.1,70.4,Low,Low,0.0057
+STU02997,Data Science,37.4,42.3,High,Medium,0.0748
+STU01947,Statistics,52.9,54.5,Medium,Medium,0.0072
+STU02667,Statistics,51.3,49.9,Medium,Medium,0.0357
+STU01822,Mathematics,82.6,78.3,Low,Low,0.0056
+STU01720,Statistics,39.3,40.0,High,Medium,0.439
+STU01138,Statistics,64.0,62.6,Low,Low,0.0053
+STU00304,Statistics,56.4,61.8,Medium,Medium,0.0077
+STU02117,Statistics,60.0,61.3,Low,Medium,0.0063
+STU01148,Statistics,69.6,70.6,Low,Low,0.0056
+STU00326,Computer Applications,77.5,79.5,Low,Low,0.0056
+STU01251,Statistics,65.7,66.7,Low,Low,0.0058
+STU00411,Statistics,48.1,49.4,Medium,Medium,0.0345
+STU02945,Statistics,60.4,60.0,Low,Medium,0.0056
+STU02070,Mathematics,59.5,57.5,Medium,Medium,0.024
+STU02078,Mathematics,67.3,62.8,Low,Low,0.0053
+STU01490,Statistics,60.3,59.0,Low,Medium,0.0045
+STU02795,Data Science,71.5,61.5,Low,Low,0.0052
+STU02034,Statistics,59.3,54.3,Medium,Medium,0.0081
+STU00400,Mathematics,51.2,51.5,Medium,Medium,0.0161
+STU00038,Data Science,64.5,60.2,Low,Low,0.0073
+STU01157,Statistics,66.4,61.7,Low,Low,0.0067
+STU00627,Computer Applications,58.2,58.0,Medium,Medium,0.0067
+STU01162,Mathematics,60.5,56.9,Low,Medium,0.0053
+STU01412,Computer Applications,82.8,79.9,Low,Low,0.0057
+STU02239,Statistics,46.3,46.8,Medium,Medium,0.0182
+STU01020,Mathematics,65.9,69.4,Low,Low,0.0057
+STU02114,Data Science,59.9,57.0,Medium,Medium,0.0061
+STU00841,Data Science,72.3,78.8,Low,Low,0.0056
+STU00421,Statistics,55.6,57.0,Medium,Medium,0.0073
+STU01846,Data Science,46.6,47.4,Medium,Medium,0.0543
+STU01637,Statistics,42.9,45.2,Medium,Medium,0.2026
+STU01789,Data Science,65.4,64.0,Low,Low,0.0068
+STU02437,Computer Applications,56.5,57.8,Medium,Medium,0.0052
+STU01430,Data Science,61.9,71.8,Low,Low,0.0065
+STU02326,Mathematics,77.9,73.7,Low,Low,0.0057
+STU02619,Data Science,44.9,50.1,Medium,Medium,0.0212
+STU02712,Computer Applications,65.7,58.8,Low,Low,0.0061
+STU02120,Statistics,61.4,69.3,Low,Low,0.0058
+STU02608,Mathematics,57.2,55.2,Medium,Medium,0.0149
+STU01997,Computer Applications,71.7,68.0,Low,Low,0.0064
+STU00919,Computer Applications,80.4,73.3,Low,Low,0.0057
+STU02982,Computer Applications,77.1,79.5,Low,Low,0.0056
+STU00892,Data Science,49.2,46.0,Medium,Medium,0.0184
+STU00430,Computer Applications,61.0,65.0,Low,Low,0.0065
+STU02996,Mathematics,53.8,54.5,Medium,Medium,0.0065
+STU00924,Mathematics,57.6,60.7,Medium,Low,0.0059
+STU01909,Statistics,55.7,57.6,Medium,Medium,0.006
+STU01333,Mathematics,72.6,73.5,Low,Low,0.0057
+STU00168,Computer Applications,57.4,56.7,Medium,Medium,0.0182
+STU02557,Computer Applications,44.4,34.5,Medium,High,0.6135
+STU02867,Statistics,73.2,75.7,Low,Low,0.0056
+STU02054,Computer Applications,86.9,93.3,Low,Low,0.0056
+STU01503,Computer Applications,76.0,73.6,Low,Low,0.0057
+STU01791,Data Science,35.3,32.0,High,High,0.7489
+STU02854,Data Science,53.0,58.7,Medium,Medium,0.0056
+STU01562,Mathematics,53.4,56.4,Medium,Medium,0.0143
+STU02757,Mathematics,61.6,65.2,Low,Low,0.0054
+STU00147,Data Science,45.2,52.4,Medium,Medium,0.0078
+STU01441,Mathematics,59.5,56.9,Medium,Medium,0.006
+STU00012,Computer Applications,77.7,71.5,Low,Low,0.0057
+STU02095,Mathematics,60.4,58.2,Low,Medium,0.0061
+STU02962,Statistics,56.3,55.0,Medium,Medium,0.0066
+STU02819,Statistics,68.7,67.0,Low,Low,0.0057
+STU01079,Computer Applications,52.1,52.3,Medium,Medium,0.01
+STU01537,Computer Applications,71.9,71.9,Low,Low,0.0057
+STU00415,Computer Applications,49.9,49.2,Medium,Medium,0.0202
+STU00515,Statistics,59.9,58.8,Medium,Medium,0.0089
+STU02861,Computer Applications,50.2,46.7,Medium,Medium,0.0806
+STU01780,Mathematics,85.1,80.1,Low,Low,0.0057
+STU02509,Statistics,67.7,68.0,Low,Low,0.0057
+STU01263,Computer Applications,62.8,65.8,Low,Low,0.0055
+STU02585,Statistics,67.2,66.2,Low,Low,0.0056
+STU02125,Mathematics,71.0,66.4,Low,Low,0.0056
+STU02508,Data Science,57.6,53.6,Medium,Medium,0.0067
+STU00803,Mathematics,58.3,61.6,Medium,Low,0.0042
+STU01494,Mathematics,41.3,38.8,Medium,High,0.5315
+STU02281,Statistics,77.6,76.5,Low,Low,0.0057
+STU01114,Data Science,53.3,55.6,Medium,Medium,0.0058
+STU02744,Mathematics,32.9,38.2,High,Medium,0.4852
+STU02611,Mathematics,42.0,46.6,Medium,Medium,0.0717
+STU02390,Data Science,64.6,63.0,Low,Low,0.0049
+STU00488,Data Science,61.0,57.0,Low,Medium,0.0064
+STU01330,Data Science,65.4,65.1,Low,Low,0.0061
+STU02316,Data Science,62.9,67.4,Low,Low,0.0061
+STU00878,Statistics,55.6,58.2,Medium,Medium,0.0138
+STU01999,Statistics,56.0,57.1,Medium,Medium,0.0054
+STU02734,Mathematics,56.8,56.9,Medium,Medium,0.0052
+STU00384,Statistics,37.4,40.7,High,Medium,0.282
+STU02355,Statistics,39.0,41.6,High,Medium,0.1943
+STU00799,Statistics,62.4,66.1,Low,Low,0.0055
+STU00109,Mathematics,73.4,75.3,Low,Low,0.0057
+STU00579,Data Science,58.0,58.6,Medium,Medium,0.0144
+STU01776,Statistics,74.3,72.2,Low,Low,0.0059
+STU02852,Data Science,84.6,84.0,Low,Low,0.0057
+STU02205,Statistics,73.7,70.1,Low,Low,0.0057
+STU02483,Data Science,60.2,63.2,Low,Low,0.0046
+STU02040,Statistics,61.1,59.6,Low,Low,0.0069
+STU02924,Statistics,58.6,58.3,Medium,Medium,0.0052
+STU02562,Data Science,63.2,69.2,Low,Low,0.0056
+STU02683,Computer Applications,72.3,72.1,Low,Low,0.0057
+STU01090,Data Science,59.8,57.1,Medium,Medium,0.0053
+STU02818,Statistics,67.8,67.9,Low,Low,0.0057
+STU01087,Mathematics,44.9,42.5,Medium,Medium,0.2435
+STU00179,Statistics,52.1,55.6,Medium,Medium,0.0389
+STU02614,Data Science,47.8,52.3,Medium,Medium,0.0202
+STU00900,Statistics,37.5,39.3,High,Medium,0.4287
+STU00801,Computer Applications,48.8,51.1,Medium,Medium,0.0083
+STU00175,Mathematics,52.3,48.7,Medium,Medium,0.0955
+STU00266,Statistics,64.2,67.5,Low,Low,0.0056
+STU00226,Data Science,53.0,55.7,Medium,Medium,0.0062
+STU02348,Mathematics,55.7,55.5,Medium,Medium,0.0098
+STU02322,Computer Applications,69.2,65.7,Low,Low,0.005
+STU02359,Statistics,77.5,77.1,Low,Low,0.0057
+STU00714,Computer Applications,64.5,65.8,Low,Low,0.0071
+STU02925,Computer Applications,46.4,50.8,Medium,Medium,0.0113
+STU01191,Computer Applications,70.2,72.9,Low,Low,0.0057
+STU02931,Computer Applications,64.9,62.5,Low,Low,0.0052
+STU00321,Mathematics,66.6,60.3,Low,Medium,0.0045
+STU00389,Statistics,64.2,64.5,Low,Low,0.006
+STU02229,Mathematics,81.8,85.8,Low,Low,0.0057
+STU00559,Mathematics,50.0,47.1,Medium,Medium,0.0201
+STU00773,Computer Applications,62.1,64.3,Low,Low,0.0061
+STU00682,Statistics,62.1,61.2,Low,Low,0.0045
+STU01018,Data Science,63.4,60.0,Low,Low,0.0047
+STU02045,Mathematics,39.7,37.9,High,Medium,0.4127
+STU00338,Mathematics,64.8,60.1,Low,Medium,0.0055
+STU00043,Mathematics,42.9,45.4,Medium,Medium,0.0766
+STU01611,Statistics,63.4,61.2,Low,Low,0.0037
+STU01711,Statistics,53.8,49.4,Medium,Medium,0.0462
+STU00686,Statistics,44.2,42.4,Medium,Medium,0.3171
+STU00328,Statistics,57.6,64.3,Medium,Low,0.0069
+STU01342,Statistics,62.2,64.5,Low,Low,0.0054
+STU01703,Statistics,60.4,54.7,Low,Medium,0.0219
+STU02898,Data Science,65.1,62.6,Low,Low,0.0054
+STU00487,Statistics,61.0,60.5,Low,Low,0.0064
+STU01558,Data Science,73.1,73.8,Low,Low,0.0058
+STU01517,Data Science,52.2,55.9,Medium,Medium,0.0064
+STU00981,Mathematics,70.4,70.8,Low,Low,0.0057
+STU00417,Data Science,83.6,77.2,Low,Low,0.0057
+STU01823,Computer Applications,74.7,79.6,Low,Low,0.0057
+STU01904,Statistics,48.6,53.2,Medium,Medium,0.0065
+STU02364,Data Science,65.5,62.3,Low,Low,0.0055
+STU00890,Mathematics,43.9,44.2,Medium,Medium,0.0582
+STU01622,Data Science,66.1,63.0,Low,Low,0.0051
+STU01577,Data Science,52.5,58.5,Medium,Medium,0.0052
+STU01128,Data Science,64.7,59.7,Low,Low,0.0045
+STU00724,Mathematics,46.7,45.1,Medium,Medium,0.0676
+STU02495,Computer Applications,78.8,77.1,Low,Low,0.0057
+STU02876,Computer Applications,35.5,37.1,High,High,0.6139
+STU01705,Data Science,56.5,63.9,Medium,Low,0.0053
+STU02772,Mathematics,76.5,68.8,Low,Low,0.0056
+STU01286,Data Science,67.7,68.6,Low,Low,0.0056
+STU02365,Mathematics,92.7,86.1,Low,Low,0.0057
+STU00597,Mathematics,57.6,58.5,Medium,Medium,0.0058
+STU01327,Data Science,65.3,67.2,Low,Low,0.0057
+STU02894,Data Science,55.7,54.1,Medium,Medium,0.0116
+STU02018,Computer Applications,56.9,56.8,Medium,Medium,0.0059
+STU00469,Data Science,79.8,75.9,Low,Low,0.0057
+STU02639,Mathematics,71.0,67.7,Low,Low,0.0058
+STU02622,Mathematics,56.5,54.5,Medium,Medium,0.0085
+STU00823,Computer Applications,56.5,56.8,Medium,Medium,0.0079
+STU01816,Data Science,40.3,40.6,Medium,Medium,0.2052
+STU00811,Mathematics,53.1,55.4,Medium,Medium,0.0065
+STU01488,Mathematics,59.5,53.9,Medium,Medium,0.0073
+STU02908,Computer Applications,46.1,47.3,Medium,Medium,0.2045
+STU01478,Statistics,38.0,39.8,High,Medium,0.2944
+STU02473,Mathematics,65.9,64.1,Low,Low,0.0054
+STU00844,Statistics,63.8,62.8,Low,Low,0.0044
+STU00228,Mathematics,78.3,79.1,Low,Low,0.0057
+STU02918,Computer Applications,88.6,79.2,Low,Low,0.0057
+STU02195,Data Science,65.4,69.0,Low,Low,0.0058
+STU02434,Computer Applications,68.9,62.6,Low,Low,0.0077
+STU01623,Data Science,70.5,72.3,Low,Low,0.0056
+STU02589,Computer Applications,69.0,64.3,Low,Low,0.005
+STU02870,Statistics,68.0,68.8,Low,Low,0.0056
+STU02386,Statistics,55.2,56.4,Medium,Medium,0.0061
+STU01867,Mathematics,59.3,63.5,Medium,Low,0.0055
+STU01953,Data Science,55.2,43.9,Medium,Medium,0.0567
+STU01056,Statistics,67.3,69.9,Low,Low,0.0058
+STU00298,Mathematics,55.5,57.6,Medium,Medium,0.0057
+STU02989,Computer Applications,54.5,57.6,Medium,Medium,0.0055
+STU02949,Statistics,71.2,64.0,Low,Low,0.0054
+STU01854,Statistics,55.7,57.1,Medium,Medium,0.0061
+STU02907,Data Science,78.1,75.8,Low,Low,0.0056
+STU01314,Data Science,70.7,66.8,Low,Low,0.0054
+STU00115,Statistics,61.0,62.6,Low,Low,0.0068
+STU02335,Data Science,61.8,54.9,Low,Medium,0.0139
+STU01717,Computer Applications,58.1,58.7,Medium,Medium,0.0057
+STU02004,Mathematics,64.8,65.0,Low,Low,0.0056
+STU01951,Mathematics,66.2,62.5,Low,Low,0.0062
+STU01824,Data Science,75.8,73.3,Low,Low,0.0056
+STU01109,Data Science,72.7,71.5,Low,Low,0.0057
+STU01811,Statistics,39.6,38.0,High,High,0.5318
+STU02420,Data Science,29.4,33.3,High,High,0.7462
+STU00637,Statistics,58.6,53.8,Medium,Medium,0.0091
+STU01066,Computer Applications,57.4,60.1,Medium,Medium,0.0046
+STU01933,Data Science,63.8,58.0,Low,Medium,0.0045
+STU01357,Data Science,61.4,54.1,Low,Medium,0.0101
+STU01913,Data Science,73.3,71.1,Low,Low,0.0056
+STU00470,Statistics,55.8,55.5,Medium,Medium,0.0065
+STU02276,Mathematics,24.5,28.9,High,High,0.7618
+STU00624,Computer Applications,57.4,52.7,Medium,Medium,0.0296
+STU00225,Data Science,53.4,58.5,Medium,Medium,0.0054
+STU02697,Computer Applications,68.7,73.0,Low,Low,0.0066
+STU01961,Computer Applications,56.6,55.0,Medium,Medium,0.0121
+STU00964,Mathematics,59.4,59.1,Medium,Medium,0.0065
+STU02096,Statistics,61.4,59.6,Low,Medium,0.0042
+STU01804,Data Science,53.5,59.3,Medium,Medium,0.0087
+STU02106,Computer Applications,46.2,50.1,Medium,Medium,0.0552
+STU02263,Statistics,56.1,62.4,Medium,Low,0.0062
+STU00405,Statistics,60.0,60.4,Low,Low,0.0067
+STU01892,Statistics,45.4,48.9,Medium,Medium,0.0153
+STU01294,Mathematics,41.6,43.6,Medium,Medium,0.1811
+STU01868,Statistics,60.5,57.5,Low,Medium,0.0074
+STU02171,Mathematics,56.1,57.5,Medium,Medium,0.0059
+STU02383,Mathematics,54.9,47.4,Medium,Medium,0.0517
+STU02750,Data Science,50.3,56.4,Medium,Medium,0.0075
+STU01673,Data Science,59.3,60.3,Medium,Low,0.005
+STU00530,Mathematics,73.2,73.4,Low,Low,0.0067
+STU00677,Statistics,81.2,86.3,Low,Low,0.0056
+STU00019,Mathematics,67.4,73.2,Low,Low,0.0057
+STU00315,Mathematics,72.4,74.4,Low,Low,0.0057
+STU00073,Mathematics,46.3,49.4,Medium,Medium,0.0147
+STU01698,Computer Applications,82.9,88.1,Low,Low,0.0057
+STU01070,Mathematics,49.9,58.3,Medium,Medium,0.0068
+STU01731,Data Science,64.0,55.7,Low,Medium,0.0113
+STU00458,Statistics,50.7,48.6,Medium,Medium,0.0094
+STU01368,Data Science,78.9,76.0,Low,Low,0.0056
+STU00390,Data Science,45.9,41.8,Medium,Medium,0.0941
+STU01152,Mathematics,78.9,78.2,Low,Low,0.0057
+STU00206,Mathematics,54.8,55.8,Medium,Medium,0.0078
+STU00593,Computer Applications,88.8,86.3,Low,Low,0.0057
+STU00622,Data Science,56.4,54.0,Medium,Medium,0.0089
+STU01575,Computer Applications,45.1,43.4,Medium,Medium,0.1184
+STU02988,Mathematics,70.4,72.5,Low,Low,0.007
+STU02484,Computer Applications,60.4,64.0,Low,Low,0.0052
+STU00983,Statistics,65.8,64.2,Low,Low,0.006
+STU00029,Mathematics,59.5,65.0,Medium,Low,0.0053
+STU01630,Statistics,64.9,68.5,Low,Low,0.0057
+STU01156,Mathematics,71.2,64.3,Low,Low,0.0051
+STU02341,Computer Applications,75.1,78.3,Low,Low,0.0057
+STU00785,Computer Applications,57.1,58.7,Medium,Low,0.01
+STU00963,Statistics,53.6,53.3,Medium,Medium,0.0071
+STU01644,Mathematics,67.6,66.7,Low,Low,0.0054
+STU02946,Computer Applications,56.0,58.6,Medium,Medium,0.0051
+STU02575,Computer Applications,62.6,61.7,Low,Medium,0.0092
+STU01032,Data Science,62.0,66.8,Low,Low,0.0057
+STU00671,Statistics,65.7,67.3,Low,Low,0.0054
+STU02236,Statistics,46.1,47.4,Medium,Medium,0.0208
+STU02547,Data Science,74.3,65.9,Low,Low,0.0054
+STU02217,Data Science,49.1,54.3,Medium,Medium,0.0063
+STU01814,Data Science,65.6,64.4,Low,Low,0.0053
+STU01361,Data Science,67.7,58.6,Low,Medium,0.0137
+STU00042,Statistics,68.6,66.1,Low,Low,0.0055
+STU00343,Computer Applications,66.8,62.7,Low,Low,0.0056
+STU02404,Mathematics,53.4,56.0,Medium,Medium,0.0059
+STU01289,Mathematics,74.3,80.4,Low,Low,0.0057
+STU02468,Mathematics,72.6,77.2,Low,Low,0.0057
+STU02809,Computer Applications,59.0,61.1,Medium,Medium,0.0052
+STU01459,Data Science,75.2,72.6,Low,Low,0.0056
+STU01944,Data Science,27.2,36.0,High,High,0.5666
+STU02753,Computer Applications,45.4,45.1,Medium,Medium,0.118
+STU01632,Computer Applications,45.1,44.6,Medium,Medium,0.225
+STU01169,Statistics,55.1,53.9,Medium,Medium,0.0078
+STU00531,Mathematics,60.3,60.4,Low,Medium,0.0068
+STU01469,Computer Applications,47.2,49.3,Medium,Medium,0.0312
+STU00040,Mathematics,71.2,69.4,Low,Low,0.0057
+STU00845,Mathematics,69.6,67.1,Low,Low,0.0058
+STU00051,Statistics,59.3,59.9,Medium,Low,0.0053
+STU02177,Mathematics,66.1,69.1,Low,Low,0.0055
+STU02884,Computer Applications,78.2,80.3,Low,Low,0.0057
+STU02539,Computer Applications,73.3,74.5,Low,Low,0.0057
+STU02268,Mathematics,41.4,43.0,Medium,Medium,0.0394
+STU00833,Data Science,48.6,44.2,Medium,Medium,0.0612
+STU00289,Statistics,60.9,53.9,Low,Medium,0.0106
+STU00288,Data Science,52.1,49.1,Medium,Medium,0.0438
+STU00945,Statistics,64.5,64.2,Low,Low,0.0052
+STU00812,Computer Applications,43.5,52.2,Medium,Medium,0.0089
+STU01344,Mathematics,53.7,51.2,Medium,Medium,0.0232
+STU00044,Statistics,57.2,57.5,Medium,Medium,0.006
+STU00851,Statistics,60.9,62.7,Low,Low,0.0049
+STU01910,Mathematics,44.9,60.7,Medium,Medium,0.0095
+STU00584,Mathematics,42.3,50.4,Medium,Medium,0.0095
+STU01173,Statistics,65.0,54.1,Low,Medium,0.0063
+STU02510,Computer Applications,56.8,61.5,Medium,Low,0.0041
+STU01360,Statistics,68.3,64.5,Low,Low,0.0053
+STU00839,Mathematics,81.5,81.8,Low,Low,0.0057
+STU01860,Computer Applications,52.9,53.7,Medium,Medium,0.0069
+STU00021,Mathematics,39.2,54.2,High,Medium,0.0093
+STU01098,Data Science,59.5,64.5,Medium,Low,0.0055
+STU01985,Statistics,58.6,53.8,Medium,Medium,0.0073
+STU02609,Data Science,66.4,68.4,Low,Low,0.0057
+STU00270,Computer Applications,63.1,59.5,Low,Medium,0.0046
+STU00022,Computer Applications,52.0,54.3,Medium,Medium,0.0093
+STU02248,Mathematics,54.4,56.4,Medium,Medium,0.0093
+STU02944,Statistics,56.8,56.7,Medium,Medium,0.0069
+STU00214,Mathematics,51.3,57.0,Medium,Medium,0.0062
+STU01801,Computer Applications,63.0,58.5,Low,Medium,0.0063
+STU01318,Computer Applications,63.8,60.0,Low,Low,0.0039
+STU01195,Mathematics,73.0,78.3,Low,Low,0.0057
+STU02287,Statistics,63.2,68.9,Low,Low,0.0057
+STU00960,Data Science,61.1,61.6,Low,Low,0.005
+STU00555,Data Science,67.5,62.1,Low,Low,0.0066
+STU02774,Statistics,53.3,56.6,Medium,Medium,0.0079
+STU01282,Computer Applications,26.9,33.7,High,High,0.7713
+STU01209,Data Science,80.0,79.1,Low,Low,0.0057
+STU02974,Data Science,53.5,53.4,Medium,Medium,0.0065
+STU00618,Statistics,58.6,57.9,Medium,Medium,0.0051
+STU02321,Data Science,65.4,67.5,Low,Low,0.0055
+STU02084,Statistics,58.0,60.9,Medium,Low,0.0068
+STU01547,Computer Applications,45.8,41.2,Medium,Medium,0.3507
+STU02354,Mathematics,63.7,58.7,Low,Low,0.0045
+STU02012,Data Science,68.4,72.1,Low,Low,0.0057
+STU00606,Mathematics,69.8,63.6,Low,Low,0.0048
+STU00571,Mathematics,48.7,47.4,Medium,Medium,0.0644
+STU02791,Computer Applications,70.5,73.9,Low,Low,0.0057
+STU02221,Computer Applications,55.1,54.8,Medium,Medium,0.0122
+STU00537,Computer Applications,54.1,53.4,Medium,Medium,0.0074
+STU01572,Computer Applications,60.7,60.3,Low,Low,0.0048
+STU00837,Data Science,61.0,57.6,Low,Medium,0.0058
+STU01538,Mathematics,36.8,42.1,High,Medium,0.2534
+STU02407,Statistics,62.4,62.7,Low,Low,0.0066
+STU00449,Statistics,63.3,66.6,Low,Low,0.0055
+STU02742,Statistics,69.8,68.7,Low,Low,0.0057
+STU02544,Mathematics,66.4,68.7,Low,Low,0.0056
+STU01017,Mathematics,61.3,65.2,Low,Low,0.0063
+STU00649,Mathematics,52.9,56.3,Medium,Medium,0.0084
+STU00615,Computer Applications,53.6,55.6,Medium,Medium,0.0061
+STU00825,Statistics,43.0,39.4,Medium,Medium,0.3193
+STU01177,Statistics,51.8,55.8,Medium,Medium,0.0058
+STU02498,Mathematics,40.2,44.6,Medium,Medium,0.098
+STU01246,Mathematics,57.8,61.1,Medium,Low,0.0068
+STU02238,Computer Applications,61.3,59.1,Low,Medium,0.0046
+STU01983,Computer Applications,58.6,56.6,Medium,Medium,0.0055
+STU02308,Statistics,62.7,60.9,Low,Medium,0.0062
+STU01256,Data Science,52.9,56.8,Medium,Medium,0.0081
+STU02336,Mathematics,62.0,57.7,Low,Medium,0.0052
+STU00058,Computer Applications,81.3,74.0,Low,Low,0.0057
+STU02980,Mathematics,80.9,75.3,Low,Low,0.0057
+STU01926,Mathematics,51.9,52.9,Medium,Medium,0.0127
+STU01702,Data Science,55.7,51.1,Medium,Medium,0.0122
+STU00497,Mathematics,43.8,42.3,Medium,Medium,0.2818
+STU02693,Computer Applications,58.3,59.8,Medium,Low,0.0042
+STU01254,Data Science,59.9,63.5,Medium,Low,0.0052
+STU02558,Statistics,75.9,77.3,Low,Low,0.0057
+STU02372,Statistics,61.1,57.0,Low,Medium,0.0066
+STU02684,Data Science,48.5,49.7,Medium,Medium,0.011
+STU02821,Data Science,42.7,42.4,Medium,Medium,0.1202
+STU00196,Mathematics,43.5,53.2,Medium,Medium,0.0075
+STU00299,Mathematics,46.0,40.2,Medium,Medium,0.3906
+STU02610,Statistics,51.0,46.7,Medium,Medium,0.0754
+STU02210,Computer Applications,58.7,57.8,Medium,Medium,0.0055
+STU00076,Mathematics,65.2,66.6,Low,Low,0.0106
+STU00018,Statistics,43.7,48.4,Medium,Medium,0.1659
+STU02601,Mathematics,61.7,60.7,Low,Low,0.0046
+STU00648,Mathematics,41.8,42.1,Medium,Medium,0.1602
+STU01916,Data Science,25.2,24.6,High,High,0.7829
+STU01714,Data Science,69.7,59.6,Low,Low,0.0062
+STU00276,Statistics,70.5,66.0,Low,Low,0.0057
+STU02869,Computer Applications,69.1,58.7,Low,Medium,0.0044
+STU00014,Statistics,55.5,59.4,Medium,Low,0.0091
+STU00193,Mathematics,50.4,50.7,Medium,Medium,0.0115
+STU02787,Mathematics,70.0,65.9,Low,Low,0.005
+STU02363,Data Science,55.9,61.6,Medium,Low,0.0046
+STU01894,Mathematics,40.7,36.9,Medium,High,0.5466
+STU01057,Statistics,61.1,66.4,Low,Low,0.0054
+STU01112,Statistics,63.5,58.5,Low,Medium,0.0062
+STU01225,Data Science,47.1,48.6,Medium,Medium,0.0098
+STU02820,Statistics,55.9,67.4,Medium,Low,0.0058
+STU02855,Mathematics,61.5,55.1,Low,Medium,0.0068
+STU01682,Mathematics,62.8,56.5,Low,Medium,0.007
+STU01253,Statistics,49.1,51.5,Medium,Medium,0.0121
+STU01980,Statistics,56.3,59.7,Medium,Medium,0.005
+STU02792,Computer Applications,70.6,67.8,Low,Low,0.0057
+STU01115,Mathematics,46.9,52.4,Medium,Medium,0.015
+STU00836,Data Science,43.9,47.1,Medium,Medium,0.0135
+STU02872,Mathematics,59.3,64.9,Medium,Low,0.0054
+STU01783,Computer Applications,31.2,38.8,High,High,0.5108
+STU01680,Mathematics,59.2,51.3,Medium,Medium,0.008
+STU01889,Mathematics,44.2,42.7,Medium,Medium,0.0711
+STU00599,Statistics,55.0,52.8,Medium,Medium,0.0073
+STU02594,Computer Applications,61.3,58.0,Low,Medium,0.0096
+STU00324,Statistics,76.1,70.0,Low,Low,0.0058
+STU01881,Mathematics,65.3,67.8,Low,Low,0.0064
+STU02406,Statistics,49.1,44.0,Medium,Medium,0.0956
+STU00969,Data Science,72.2,71.0,Low,Low,0.0057
+STU01866,Mathematics,57.6,60.9,Medium,Medium,0.0048
+STU02868,Statistics,87.9,86.5,Low,Low,0.0056
+STU01174,Mathematics,33.5,35.4,High,Medium,0.4795
+STU02785,Mathematics,66.6,68.0,Low,Low,0.0059
+STU00255,Statistics,52.8,52.2,Medium,Medium,0.0074
+STU00003,Mathematics,69.3,72.2,Low,Low,0.0057
+STU00238,Data Science,58.6,57.0,Medium,Medium,0.0066
+STU02293,Data Science,71.9,72.5,Low,Low,0.0058
+STU00331,Data Science,82.6,79.6,Low,Low,0.0057
+STU02438,Statistics,67.9,60.1,Low,Low,0.0045
+STU02775,Statistics,66.3,58.7,Low,Low,0.0111
+STU02663,Mathematics,56.8,54.3,Medium,Medium,0.0063
+STU01875,Mathematics,47.4,44.9,Medium,Medium,0.0248
+STU02457,Data Science,68.2,70.4,Low,Low,0.0058
+STU02176,Mathematics,59.4,53.1,Medium,Medium,0.0112
+STU02501,Data Science,65.3,64.7,Low,Low,0.0045
+STU01556,Mathematics,53.4,56.8,Medium,Medium,0.0085
+STU02061,Statistics,46.3,40.7,Medium,Medium,0.2808
+STU01919,Mathematics,58.0,58.6,Medium,Medium,0.004
+STU02444,Statistics,67.6,71.9,Low,Low,0.0057
+STU02874,Computer Applications,42.1,44.5,Medium,Medium,0.0758
+STU01887,Computer Applications,51.1,52.4,Medium,Medium,0.0091
+STU01636,Data Science,69.5,71.7,Low,Low,0.0056
+STU01002,Statistics,51.0,53.5,Medium,Medium,0.0067
+STU02786,Data Science,70.4,69.0,Low,Low,0.0056
+STU03000,Data Science,53.4,53.1,Medium,Medium,0.0071
+STU01258,Mathematics,50.9,58.8,Medium,Medium,0.0067
+STU02224,Data Science,60.4,58.9,Low,Low,0.0062
+STU02864,Statistics,89.1,89.5,Low,Low,0.0056
+STU02339,Computer Applications,70.9,67.2,Low,Low,0.0058
+STU01725,Statistics,65.9,65.6,Low,Low,0.0056
+STU00074,Statistics,69.7,68.4,Low,Low,0.0058
+STU01444,Statistics,71.2,71.8,Low,Low,0.0056
+STU01091,Statistics,54.3,57.4,Medium,Medium,0.0118
+STU00563,Mathematics,68.3,62.0,Low,Low,0.0075
+STU02957,Mathematics,63.1,64.4,Low,Low,0.0086
+STU02649,Computer Applications,63.9,57.4,Low,Medium,0.0082
+STU02917,Data Science,68.9,77.4,Low,Low,0.0057
+STU02976,Computer Applications,66.4,68.4,Low,Low,0.0056
+STU01856,Data Science,49.8,55.5,Medium,Medium,0.0066
+STU01411,Statistics,65.9,67.3,Low,Low,0.0057
+STU00539,Data Science,39.4,35.9,High,High,0.5505
+STU00996,Computer Applications,72.8,69.1,Low,Low,0.0057
+STU02068,Computer Applications,54.7,58.6,Medium,Medium,0.0061
+STU02923,Computer Applications,49.2,51.5,Medium,Medium,0.0085
+STU01593,Data Science,53.8,53.8,Medium,Medium,0.0126
+STU02466,Mathematics,57.9,55.2,Medium,Medium,0.0068
+STU01792,Statistics,56.0,49.5,Medium,Medium,0.0184
+STU01827,Statistics,67.6,67.6,Low,Low,0.0056
+STU01943,Mathematics,40.4,43.0,Medium,Medium,0.2534
+STU00335,Statistics,64.4,63.2,Low,Low,0.0067
+STU00272,Data Science,54.7,59.2,Medium,Medium,0.0069
+STU02313,Mathematics,80.9,79.1,Low,Low,0.0057
+STU01931,Data Science,38.3,40.4,High,Medium,0.3229
+STU01064,Computer Applications,70.5,68.1,Low,Low,0.0056
+STU00733,Computer Applications,63.8,65.8,Low,Low,0.0052
+STU02713,Data Science,66.0,64.9,Low,Low,0.0058
+STU02623,Statistics,72.1,73.0,Low,Low,0.0057
+STU02561,Data Science,71.2,67.6,Low,Low,0.0058
+STU01337,Data Science,69.1,67.9,Low,Low,0.0054
+STU02026,Data Science,37.0,37.1,High,Medium,0.4941
+STU00481,Mathematics,60.5,59.2,Low,Medium,0.0056
+STU01966,Computer Applications,66.8,63.9,Low,Low,0.0044
+STU01701,Mathematics,39.4,40.2,High,Medium,0.4295
+STU00451,Computer Applications,52.5,54.6,Medium,Medium,0.0065
+STU01932,Statistics,49.0,53.2,Medium,Medium,0.0108
+STU01212,Statistics,46.3,47.2,Medium,Medium,0.0386
+STU00325,Computer Applications,79.6,81.9,Low,Low,0.0057
+STU00218,Computer Applications,75.9,76.3,Low,Low,0.0057
+STU02916,Mathematics,76.0,78.9,Low,Low,0.0057
+STU00685,Mathematics,53.0,54.9,Medium,Medium,0.0069
+STU01414,Statistics,72.3,74.2,Low,Low,0.0056
+STU02998,Mathematics,76.4,76.9,Low,Low,0.0057
+STU01590,Statistics,61.0,57.5,Low,Medium,0.0072
+STU02463,Statistics,46.7,45.4,Medium,Medium,0.0204
+STU02431,Statistics,49.1,43.8,Medium,Medium,0.0827
+STU02839,Computer Applications,61.7,61.5,Low,Low,0.0049
+STU02490,Computer Applications,66.3,64.0,Low,Low,0.0066
+STU00954,Data Science,42.7,47.5,Medium,Medium,0.0182
+STU02153,Computer Applications,46.3,44.1,Medium,Medium,0.0938
+STU01353,Mathematics,44.0,42.4,Medium,Medium,0.3573
+STU02055,Statistics,67.8,63.2,Low,Low,0.0056
+STU01356,Data Science,62.6,56.9,Low,Medium,0.0047
+STU02520,Mathematics,34.3,37.2,High,High,0.5184
+STU01614,Statistics,56.0,52.9,Medium,Medium,0.0161
+STU00643,Data Science,74.4,76.3,Low,Low,0.0056
+STU02494,Computer Applications,38.4,42.1,High,Medium,0.4242
+STU01729,Mathematics,67.3,65.8,Low,Low,0.0055
+STU02502,Computer Applications,61.4,58.9,Low,Medium,0.0054
+STU00933,Computer Applications,71.9,71.8,Low,Low,0.0056
+STU01862,Mathematics,48.2,54.3,Medium,Medium,0.0119
+STU00232,Data Science,53.5,58.3,Medium,Medium,0.0066
+STU02886,Mathematics,75.7,74.9,Low,Low,0.0057
+STU01296,Mathematics,76.0,69.2,Low,Low,0.0056
+STU00414,Statistics,63.2,62.0,Low,Low,0.0046
+STU02788,Statistics,71.2,60.7,Low,Low,0.0058
+STU00633,Mathematics,54.9,54.8,Medium,Medium,0.0059
+STU02301,Data Science,59.3,54.0,Medium,Medium,0.0114
+STU00132,Mathematics,45.5,43.8,Medium,Medium,0.0717
+STU00442,Data Science,61.3,57.4,Low,Medium,0.0058
+STU00350,Data Science,78.2,72.5,Low,Low,0.0056
+STU00006,Statistics,48.3,47.7,Medium,Medium,0.0314
+STU00719,Statistics,58.7,57.2,Medium,Medium,0.0077
+STU02002,Mathematics,60.5,60.9,Low,Low,0.0049
+STU00399,Computer Applications,57.1,51.9,Medium,Medium,0.0081
+STU01519,Mathematics,66.0,56.1,Low,Medium,0.0052
+STU02014,Computer Applications,67.3,65.9,Low,Low,0.0067
+STU01580,Data Science,64.4,69.3,Low,Low,0.0055
+STU00160,Statistics,51.3,55.4,Medium,Medium,0.0067
+STU00857,Statistics,55.3,57.0,Medium,Medium,0.0069
+STU01293,Computer Applications,54.8,53.5,Medium,Medium,0.0075
+STU02987,Data Science,64.4,60.7,Low,Low,0.0052
+STU02811,Data Science,55.7,60.3,Medium,Low,0.0055
+STU02578,Statistics,49.8,46.3,Medium,Medium,0.0723
+STU02970,Data Science,50.9,57.5,Medium,Medium,0.0067
+STU02035,Statistics,61.7,68.6,Low,Low,0.0055
+STU01315,Mathematics,71.4,67.5,Low,Low,0.006
+STU00520,Mathematics,79.3,81.0,Low,Low,0.0057
+STU02760,Data Science,56.8,58.9,Medium,Low,0.0067
+STU02201,Computer Applications,56.0,53.2,Medium,Medium,0.0066
+STU00505,Data Science,36.1,33.0,High,High,0.6485
+STU02700,Mathematics,46.5,44.6,Medium,Medium,0.0451
+STU01408,Mathematics,67.8,66.5,Low,Low,0.0053
+STU02999,Statistics,57.5,64.2,Medium,Low,0.0056
